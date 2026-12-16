@@ -1,0 +1,41 @@
+{
+  "name": "agent-lessons-memory",
+  "version": "0.1.0",
+  "description": "Reviewable lessons-learned memory for Claude Code, Codex CLI and Gemini CLI, with no background model calls.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "lessons": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-hooks",
+    "codex-cli",
+    "gemini-cli",
+    "agent-memory",
+    "lessons-learned",
+    "ai-agents"
+  ]
+}
